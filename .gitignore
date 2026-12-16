@@ -1,0 +1,38 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build directories
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+**/x64/
+**/x86/
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+*.pch
+*.idb
+*.lib
+*.exp
+
+# Visual Studio cache
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# Windows
+Thumbs.db
+Desktop.ini
